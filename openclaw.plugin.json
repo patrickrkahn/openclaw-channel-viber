@@ -1,0 +1,48 @@
+{
+  "id": "viber",
+  "name": "Viber",
+  "description": "Connect OpenClaw to Viber via the Bot API",
+  "channels": ["viber"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "accounts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "token": { "type": "string" },
+            "webhookUrl": { "type": "string" },
+            "name": { "type": "string" },
+            "avatar": { "type": "string" },
+            "allowList": { "type": "array", "items": { "type": "string" } },
+            "enabled": { "type": "boolean" }
+          },
+          "required": ["token"]
+        }
+      }
+    }
+  },
+  "uiHints": {
+    "accounts[].token": {
+      "label": "Bot Auth Token",
+      "sensitive": true,
+      "help": "Your Viber Bot API authentication token"
+    },
+    "accounts[].webhookUrl": {
+      "label": "Webhook URL",
+      "placeholder": "https://your-domain.com/webhooks/viber"
+    },
+    "accounts[].name": {
+      "label": "Bot Display Name"
+    },
+    "accounts[].avatar": {
+      "label": "Bot Avatar URL"
+    },
+    "accounts[].allowList": {
+      "label": "Allowed User IDs",
+      "help": "Viber user IDs allowed to interact with the bot"
+    }
+  }
+}
