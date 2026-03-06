@@ -1,5 +1,5 @@
 {
-  "name": "@imaginarium/openclaw-channel-viber",
+  "name": "@patrickrkahn/openclaw-channel-viber",
   "version": "0.1.0",
   "description": "Viber channel plugin for OpenClaw",
   "type": "module",
@@ -28,7 +28,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/imaginarium/openclaw-channel-viber"
+    "url": "https://github.com/patrickrkahn/openclaw-channel-viber"
   },
   "keywords": ["openclaw", "viber", "channel", "plugin", "bot"]
 }
