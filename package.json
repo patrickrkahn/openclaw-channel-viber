@@ -23,12 +23,21 @@
     "typescript": "^5.4.0"
   },
   "openclaw": {
-    "pluginId": "viber"
+    "pluginId": "viber",
+    "extensions": [
+      "./dist/index.js"
+    ]
   },
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/patrickrkahn/openclaw-channel-viber"
   },
-  "keywords": ["openclaw", "viber", "channel", "plugin", "bot"]
+  "keywords": [
+    "openclaw",
+    "viber",
+    "channel",
+    "plugin",
+    "bot"
+  ]
 }
