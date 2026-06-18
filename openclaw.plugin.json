@@ -3,6 +3,12 @@
   "name": "Viber",
   "description": "Connect OpenClaw to Viber via the Bot API",
   "channels": ["viber"],
+  "channelConfigs": {
+    "viber": {
+      "configSchema": "#/configSchema",
+      "configPath": "channels.viber"
+    }
+  },
   "configSchema": {
     "type": "object",
     "additionalProperties": false,
