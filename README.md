@@ -13,7 +13,7 @@ Connect your OpenClaw agent to Viber via the Bot API.
 
 ## What Was Fixed
 
-The original plugin from [patrickrkahn/openclaw-channel-viber](https://github.com/patrickrkahn/openclaw-channel-viber) had the following issues:
+Earlier versions of this plugin had the following issues:
 
 ### 1. Missing `defineBundledChannelEntry` (Entry Point Contract)
 The original `index.ts` exported the plugin object directly. OpenClaw's channel plugin system requires the entry point to use `defineBundledChannelEntry()` from `openclaw/plugin-sdk/channel-entry-contract`.
